@@ -2,6 +2,12 @@
 
 A full-stack file storage application inspired by Google Drive, allowing users to manage personal files and organise them into folders. Built with Node.js, Express and PostgreSQL, with cloud-based file storage.
 
+## Screenshots
+
+![File Uploader - login](./docs/screenshots/signup.png)
+![File Uploader - folder](./docs/screenshots/folder.png)
+![File Uploader - breadcrumbs](./docs/screenshots/breadcrumbs.png)
+
 ## Features
 
 - **User authentication** – Register and log in using Passport.js, with password hashing and persistent sessions.
@@ -13,20 +19,20 @@ A full-stack file storage application inspired by Google Drive, allowing users t
 
 ## Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| **Node.js** | JavaScript runtime for the backend |
-| **Express 5** | HTTP server, routing and middleware |
-| **EJS** | Server-side rendering of dynamic HTML views |
-| **PostgreSQL (Neon)** | Relational database for users, files, folders and sessions |
-| **Prisma ORM** | Database modelling, queries and schema management |
-| **Passport.js** | Local authentication strategy |
-| **bcryptjs** | Password hashing and verification |
-| **express-session** | User session management |
-| **Multer** | Multipart file uploads and request handling |
-| **Supabase Storage** | Cloud storage for uploaded files |
-| **Render** | Application hosting and deployment |
-| **JavaScript (ES Modules)** | Application logic and modular code organisation |
+| Technology                  | Purpose                                                    |
+| --------------------------- | ---------------------------------------------------------- |
+| **Node.js**                 | JavaScript runtime for the backend                         |
+| **Express 5**               | HTTP server, routing and middleware                        |
+| **EJS**                     | Server-side rendering of dynamic HTML views                |
+| **PostgreSQL (Neon)**       | Relational database for users, files, folders and sessions |
+| **Prisma ORM**              | Database modelling, queries and schema management          |
+| **Passport.js**             | Local authentication strategy                              |
+| **bcryptjs**                | Password hashing and verification                          |
+| **express-session**         | User session management                                    |
+| **Multer**                  | Multipart file uploads and request handling                |
+| **Supabase Storage**        | Cloud storage for uploaded files                           |
+| **Render**                  | Application hosting and deployment                         |
+| **JavaScript (ES Modules)** | Application logic and modular code organisation            |
 
 ## Getting Started
 
@@ -89,11 +95,11 @@ npm run dev
 
 The application was deployed using three cloud services:
 
-| Service | Responsibility |
-|---|---|
-| Render | Hosts the Express application |
-| Neon | Managed PostgreSQL database |
-| Supabase | Cloud file storage |
+| Service  | Responsibility                |
+| -------- | ----------------------------- |
+| Render   | Hosts the Express application |
+| Neon     | Managed PostgreSQL database   |
+| Supabase | Cloud file storage            |
 
 The application separates file storage from relational data: Supabase stores uploaded files, while PostgreSQL stores file metadata, folder relationships and user information.
 
